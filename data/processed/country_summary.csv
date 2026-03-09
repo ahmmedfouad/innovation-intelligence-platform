@@ -1,0 +1,21 @@
+country,region,program_count,total_funding,avg_funding,sector_count
+Brazil,Latin America,12,56850000,4737500.0,9
+Palestine,Middle East,9,17659000,1962111.111111111,7
+Nigeria,Africa,14,8485000,606071.4285714285,11
+Germany,Europe,14,7834000,559571.4285714285,7
+Sweden,Europe,13,7826000,602000.0,10
+India,Asia Pacific,12,7505000,625416.6666666666,8
+Japan,Asia Pacific,15,6897000,459800.0,9
+United Kingdom,Europe,15,6034000,402266.6666666667,10
+South Korea,Asia Pacific,13,4973000,382538.46153846156,9
+France,Europe,12,4498000,374833.3333333333,8
+Australia,Asia Pacific,9,3900000,433333.3333333333,8
+China,Asia Pacific,9,3259000,362111.1111111111,7
+Netherlands,Europe,14,3108000,222000.0,8
+United Arab Emirates,Middle East,12,2633000,219416.66666666666,8
+Canada,North America,10,2619000,261900.0,7
+Singapore,Asia Pacific,10,2570000,257000.0,7
+Switzerland,Europe,13,2252000,173230.76923076922,10
+South Africa,Africa,11,1580000,143636.36363636365,9
+Kenya,Africa,10,1260000,126000.0,6
+United States,North America,8,661000,82625.0,6
