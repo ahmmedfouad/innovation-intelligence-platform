@@ -306,7 +306,7 @@ def main():
         st.markdown(
             "<div style='text-align:right; padding-top:0.8rem;'>"
             "<span style='background:#1E293B; border:1px solid #334155; padding:6px 14px; "
-            "border-radius:20px; color:#818CF8; font-size:0.8rem; font-weight:600;'>v1.0</span>"
+            "border-radius:20px; color:#818CF8; font-size:0.8rem; font-weight:600;'>online</span>"
             "</div>",
             unsafe_allow_html=True,
         )
@@ -633,7 +633,7 @@ def main():
     st.markdown(
         f"<div class='platform-footer'>"
         f"Global Innovation & Funding Intelligence Platform &nbsp;·&nbsp; "
-        f"Powered by Python, Streamlit & AI &nbsp;·&nbsp; "
+     
         f"{len(df)} programs across {df['sector'].nunique() if 'sector' in df.columns else 0} sectors"
         f"</div>",
         unsafe_allow_html=True,
